@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CodeMaster Academy - Student Dashboard</title>
+</head>
+<body style="font-family: Arial, sans-serif; background:#f0f4f8; margin:0; padding:20px;">
+
+  <!-- Header -->
+   <center>
+  <header style="background:#1e3d59; color:white; padding:20px; border-radius:10px; margin-bottom:30px;">
+    <h1>🎓 CodeMaster Academy</h1>
+    <p>Welcome, Student! Let’s keep learning 🚀</p>
+  </header>
+</center>
+  <!-- Main content -->
+  <main style="display:flex; flex-wrap:wrap; gap:20px;">
+
+    <!-- Enrolled Courses Section -->
+    <section aria-labelledby="enrolled-courses" style="flex:2; min-width:300px;">
+      <h2 id="enrolled-courses" style="color:#1e3d59;">📚 Enrolled Courses</h2>
+
+      <article style="background:#ffe0b2; padding:15px; margin-bottom:15px; border-radius:10px; box-shadow:2px 2px 8px rgba(0,0,0,0.2);">
+        <h3>HTML Basics 📝</h3>
+        <p>Progress: <progress value="70" max="100" style="width:100%; height:20px;"></progress></p>
+        <p>Upcoming Deadline: 📅 2026-04-15</p>
+      </article>
+
+      <article style="background:#c8e6c9; padding:15px; margin-bottom:15px; border-radius:10px; box-shadow:2px 2px 8px rgba(0,0,0,0.2);">
+        <h3>CSS Advanced 🎨</h3>
+        <p>Progress: <progress value="50" max="100" style="width:100%; height:20px;"></progress></p>
+        <p>Upcoming Deadline: 📅 2026-04-20</p>
+      </article>
+
+      <article style="background:#bbdefb; padding:15px; margin-bottom:15px; border-radius:10px; box-shadow:2px 2px 8px rgba(0,0,0,0.2);">
+        <h3>JavaScript Essentials ⚡</h3>
+        <p>Progress: <progress value="30" max="100" style="width:100%; height:20px;"></progress></p>
+        <p>Upcoming Deadline: 📅 2026-04-25</p>
+      </article>
+    </section>
+
+    <!-- Right Sidebar: Video Lectures + Completed Lessons + Certificates -->
+    <aside style="flex:1; min-width:300px;">
+      
+      <!-- Video Lectures -->
+      <section aria-labelledby="video-lectures" style="margin-bottom:30px;">
+        <h2 id="video-lectures" style="color:#1e3d59;">🎥 Video Lectures</h2>
+        <video width="100%" height="180" controls style="border:3px solid #1e3d59; border-radius:10px; margin-top:10px;">
+          <source src="sample-lecture.mp4" type="video/mp4">
+          <track src="subtitles.vtt" kind="subtitles" srclang="en" label="English" default>
+          Your browser does not support the video tag.
+        </video>
+      </section>
+
+      <!-- Completed Lessons -->
+      <section aria-labelledby="completed-lessons" style="margin-bottom:30px;">
+        <h2 id="completed-lessons" style="color:#1e3d59;">✅ Completed Lessons</h2>
+        <ul style="list-style:none; padding:0;">
+          <li style="background:#f8bbd0; padding:8px; margin:5px 0; border-radius:5px;">🎯 Lesson 1: Introduction</li>
+          <li style="background:#f48fb1; padding:8px; margin:5px 0; border-radius:5px;">🎯 Lesson 2: Basics</li>
+          <li style="background:#f06292; padding:8px; margin:5px 0; border-radius:5px;">🎯 Lesson 3: Forms</li>
+        </ul>
+      </section>
+
+      <!-- Certificates -->
+      <section aria-labelledby="certificates">
+        <h2 id="certificates" style="color:#1e3d59;">🏆 Certificates</h2>
+        <p>🔒 HTML Basics: Locked ❌</p>
+        <p>🎉 CSS Advanced: Unlocked ✅</p>
+      </section>
+
+    </aside>
+
+  </main>
+
+  <!-- Footer -->
+   <center>
+  <footer style="margin-top:40px; padding:20px; background:#1e3d59; color:white; border-radius:10px;">
+    <p>&copy; 2026 CodeMaster Academy. All rights reserved.</p>
+  </footer>
+</center>
+</body>
+</html>
